@@ -1,0 +1,11 @@
+﻿{
+  "install": {
+    "include": ["^requirements\\.txt$"]
+  },
+  "start": {
+    "command": "python app.py"
+  },
+  "preview": {
+    "command": "python app.py"
+  }
+}

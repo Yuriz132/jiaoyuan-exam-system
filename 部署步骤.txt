@@ -1,0 +1,24 @@
+﻿# Glitch 部署步骤
+
+## 1. 打开 https://glitch.com ，用 GitHub 账号登录
+
+## 2. 点击 "New Project" → 选择 "Import from GitHub"
+
+## 3. 输入这个模板：`glitchdotco/hello-python`
+
+等待创建完成。
+
+## 4. 删除模板文件（除了 glitch.json）
+
+## 5. 上传这三个文件：
+- app.py
+- .env
+- glitch.json
+
+## 6. 上传 HTML 文件：
+点击 "Add File" → 上传 "教员刷题考试系统 (2).html"
+
+## 7. 完成！
+点击 "Preview" → "Open in new window"
+
+你会得到一个 xxxx.glitch.me 的地址，发给别人就能用了！
