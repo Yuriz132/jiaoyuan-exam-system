@@ -1,0 +1,10 @@
+﻿services:
+  - type: web
+    name: jiaoyuan-exam-system
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PORT
+        value: "8765"
+    plan: free
