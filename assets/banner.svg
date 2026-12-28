@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="教员刷题考试系统 — Jiaoyuan Exam System">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="55%" stop-color="#132542"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <rect x="64" y="50" width="218" height="32" rx="16" fill="#173054" stroke="#60A5FA" stroke-opacity="0.5"/>
+  <text x="173" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#BFDBFE">JIAOYUAN EXAM SYSTEM</text>
+
+  <text x="64" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="50" font-weight="800" fill="#F8FAFC">教员刷题考试系统</text>
+  <rect x="64" y="160" width="200" height="4" rx="2" fill="url(#gold)"/>
+
+  <text x="64" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" fill="#E2E8F0">单文件轻量刷题与模拟考试前端 + Python 零依赖 AI 接口代理</text>
+  <text x="64" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" fill="#93C5FD">开箱即用 · 支持讯飞 MaaS 问答代理 · 内置 Render 与 Glitch 云端部署配置</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#EFF6FF">
+    <rect x="64" y="264" width="110" height="28" rx="8" fill="#0F2038" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="119" y="283" text-anchor="middle">HTML5</text>
+    <rect x="186" y="264" width="142" height="28" rx="8" fill="#0F2038" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="257" y="283" text-anchor="middle">Python Stdlib</text>
+    <rect x="340" y="264" width="136" height="28" rx="8" fill="#0F2038" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="408" y="283" text-anchor="middle">Render/Glitch</text>
+  </g>
+
+  <g transform="translate(860, 52)">
+    <rect x="0" y="0" width="276" height="216" rx="16" fill="#091324" stroke="#2A4A75" stroke-width="1.5"/>
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#60A5FA">EXAM &amp; AI PROXY</text>
+    <rect x="22" y="54" width="20" height="20" rx="5" fill="#10B981"/>
+    <polyline points="27,64 31,68 38,59" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="54" y="58" width="180" height="12" rx="6" fill="#1E3A5F"/>
+
+    <rect x="22" y="92" width="20" height="20" rx="5" fill="#10B981"/>
+    <polyline points="27,102 31,106 38,97" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="54" y="96" width="150" height="12" rx="6" fill="#1E3A5F"/>
+
+    <rect x="22" y="130" width="20" height="20" rx="5" fill="#F59E0B"/>
+    <rect x="54" y="134" width="196" height="12" rx="6" fill="#2A4A75"/>
+
+    <rect x="22" y="168" width="232" height="30" rx="8" fill="#13294B" stroke="#3B82F6" stroke-opacity="0.5"/>
+    <text x="138" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#93C5FD">POST /chat/completions</text>
+  </g>
+</svg>
